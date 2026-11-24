@@ -387,6 +387,10 @@ MonoBehaviour:
     m_Key: menu.restart
     m_Metadata:
       m_Items: []
+  - m_Id: 11891663596150784
+    m_Key: menu.credits
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
